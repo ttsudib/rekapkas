@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rekap Kas · Tahu Telor Pak Sudibyo</title>
+<meta name="theme-color" content="#6A1212">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rekap Kas">
+<style>
+  html, body { margin:0; height:100%; background:#6A1212; }
+  iframe { position:fixed; inset:0; width:100%; height:100%; border:0; background:#F4F2F0; }
+  #wait { position:fixed; inset:0; display:grid; place-items:center; color:#fff; font:600 15px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<div id="wait">Memuat Rekap Kas…</div>
+<!-- Link Web App Rekap Kas (Apps Script) -->
+<iframe src="https://script.google.com/macros/s/AKfycbwE2NY-0ZzO1V_FhDqj5D0wKglHMXMp4MXV179XTS9RYCNmxwdVVcMmFkoFCBH2YQIY/exec"
+        allow="camera; clipboard-write; web-share"
+        onload="document.getElementById('wait').style.display='none'"></iframe>
+</body>
+</html>
